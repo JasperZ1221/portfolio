@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="赵家乐个人作品集：营销内容、市场洞察驱动与 AI 产品创新。" />
+    <meta name="theme-color" content="#ececea" />
+    <title>赵家乐 | Portfolio</title>
+    <link rel="preload" as="image" href="assets/pages/page-01.webp" fetchpriority="high" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" aria-label="主导航">
+      <a class="wordmark" href="#slide-1" aria-label="回到封面">ZHAO JIALE</a>
+      <nav class="global-links" aria-label="全局导航">
+        <a href="#slide-2" data-nav="education">教育经历</a>
+        <a href="#slide-3" data-nav="internship">实习经历</a>
+        <div class="nav-group" id="work-nav-group">
+          <button class="nav-parent" id="work-nav-toggle" type="button" aria-expanded="false" aria-controls="work-nav-submenu">作品精选 <span aria-hidden="true">⌄</span></button>
+          <div class="nav-submenu" id="work-nav-submenu">
+            <a href="#slide-6" data-nav="marketing">营销</a>
+            <a href="#slide-11" data-nav="insight">洞察</a>
+            <a href="#slide-13" data-nav="ai">AI 产品</a>
+          </div>
+        </div>
+      </nav>
+      <nav class="header-actions" aria-label="作品集操作">
+        <span class="page-status" aria-live="polite">
+          <span class="status-section" id="current-section">INTRO</span>
+          <span><span id="current-page">01</span><span id="page-total"> / 16</span></span>
+        </span>
+        <a class="text-action" href="作品集.pdf" download>PDF</a>
+        <button class="text-action" id="index-open" type="button" aria-haspopup="dialog">目录</button>
+      </nav>
+    </header>
+
+    <div class="progress-track" aria-hidden="true"><span id="progress-bar"></span></div>
+
+    <main id="portfolio" aria-label="赵家乐个人作品集"></main>
+
+    <div class="page-controls" aria-label="翻页操作">
+      <button id="previous-slide" type="button" aria-label="上一页" title="上一页">↑</button>
+      <button id="next-slide" type="button" aria-label="下一页" title="下一页">↓</button>
+    </div>
+
+    <dialog class="index-dialog" id="index-dialog" aria-label="作品集目录">
+      <button class="dialog-scrim" id="index-scrim" type="button" aria-label="关闭目录"></button>
+      <aside class="directory">
+        <div class="directory-header">
+          <p>INDEX / 16</p>
+          <button class="icon-action" id="index-close" type="button" aria-label="关闭目录" title="关闭">×</button>
+        </div>
+        <nav id="index-list" aria-label="页面目录"></nav>
+      </aside>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
